@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+
+<body>
+<a-scene background="color: #E8E1D5">
+
+  <!-- LIGHTING -->
+  <a-entity light="type: ambient; intensity: 0.8"></a-entity>
+  <a-entity light="type: directional; intensity: 1"
+            position="-2 5 4"></a-entity>
+
+  <!-- FLOOR -->
+  <a-box position="0 -0.08 0"
+         width="8" height="0.16" depth="8"
+         color="#C9B18F"></a-box>
+
+  <!-- BACK WALL - SAGE GREEN -->
+  <a-box id="backWall"
+         position="0 1.5 -4"
+         width="8" height="3" depth="0.12"
+         color="#9BA88B"></a-box>
+
+  <!-- LEFT WALL -->
+  <a-box position="-4 1.5 0"
+         width="0.12" height="3" depth="8"
+         color="#D9B99B"></a-box>
+
+  <!-- RIGHT WALL -->
+  <a-box position="4 1.5 0"
+         width="0.12" height="3" depth="8"
+         color="#E5D6C0"></a-box>
+
+  <!-- RED CHAIR - MOVED POSITION -->
+  <a-entity id="chair" position="2 0 -2">
+
+    <!-- SEAT -->
+    <a-box position="0 0.58 0"
+           width="1" height="0.16" depth="0.9"
+           color="#B94F35"></a-box>
+
+    <!-- BACKREST -->
+    <a-box position="0 1.08 -0.37"
+           width="1" height="1" depth="0.16"
+           color="#A94430"></a-box>
+
+    <!-- LEFT ARMREST -->
+    <a-box position="-0.55 0.85 0"
+           width="0.16" height="0.16" depth="0.85"
+           color="#B94F35"></a-box>
+
+    <!-- RIGHT ARMREST -->
+    <a-box position="0.55 0.85 0"
+           width="0.16" height="0.16" depth="0.85"
+           color="#B94F35"></a-box>
+
+    <!-- LEGS -->
+    <a-box position="-0.38 0.28 0.32"
+           width="0.08" height="0.56" depth="0.08"
+           color="#543C2E"></a-box>
+
+    <a-box position="0.38 0.28 0.32"
+           width="0.08" height="0.56" depth="0.08"
+           color="#543C2E"></a-box>
+
+    <a-box position="-0.38 0.28 -0.32"
+           width="0.08" height="0.56" depth="0.08"
+           color="#543C2E"></a-box>
+
+    <a-box position="0.38 0.28 -0.32"
+           width="0.08" height="0.56" depth="0.08"
+           color="#543C2E"></a-box>
+
+  </a-entity>
+
+  <!-- CAMERA -->
+  <a-entity camera
+            position="0 1.6 4.2"
+            look-controls
+            wasd-controls="acceleration: 15">
+  </a-entity>
+
+</a-scene>
+</body>
+</html>
+
